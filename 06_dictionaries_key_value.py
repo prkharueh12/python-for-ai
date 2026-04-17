@@ -1,30 +1,26 @@
-#Empty dictionary
+# Empty dictionary
 my_dict = {}
 
-player = {
-  "name": "Cantona",
-  "nationality": "France",
-  "number": 7
-}
+player = {"name": "Cantona", "nationality": "France", "number": 7}
 
-print(player["name"]) #Cantona
-print(player["job"]) # no key
+print(player["name"])  # Cantona
+print(player["job"])  # no key
 
-#changing dictionaries: Add or update
+# changing dictionaries: Add or update
 player["nationality"] = "England"
 player["email"] = "catona7@manutd.com"
 
 print(player)
 
-#remove
+# remove
 del player["email"]
 number = player.pop("number")
 print(player)
-player.clear() # remove all items
-print(player) #{}
+player.clear()  # remove all items
+print(player)  # {}
 
-print(player.keys()) # get all key
-print(player.values()) # get all valeus
+print(player.keys())  # get all key
+print(player.values())  # get all valeus
 
 if "name" in player:
-  print("Player found!")
+    print("Player found!")

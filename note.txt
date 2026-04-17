@@ -1,0 +1,5 @@
+package was installed in a different Python location:
+1️⃣ Activate your virtual environment: .\venv\Scripts\activate
+2️⃣ Install python-dotenv in the venv: python -m pip install --upgrade --force-reinstall python-dotenv
+3️⃣ Verify installation: python -m pip show python-dotenv
+//C:\Users\PARK12\Documents\WebDevCourse\PythonProjects\python-for-ai\venv\Lib\site-packages
